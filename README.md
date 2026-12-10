@@ -1,5 +1,5 @@
 # Wildfire-Susceptibility-Prediction
-Develop a geospatial ML model to classify wildfire susceptibility across California based on land-use / land-cover classification, climate conditions, topography, and vegetation.
+Develop a geospatial ML model to classify wildfire susceptibility across California based on land-use / land-cover classification and climate conditions.
 ***
 CAL FIRE perimeters GeoJSON, SNC Boundary ShapeFile, and FBFM40 GeoTIFF have been downloaded directly from source sites and are not stored in this repository.
 - CAL FIRE perimters can be installed here: [CAL FIRE](https://www.google.com/url?q=https%3A%2F%2Fgis.data.ca.gov%2Fdatasets%2FCALFIRE-Forestry%3A%3Acalifornia-fire-perimeters-all)
